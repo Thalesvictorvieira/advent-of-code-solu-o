@@ -14,10 +14,8 @@ for a in texto_enorme:
         if i[0] > posicao and a == i[1]:
             soma += i[0] - posicao
             posicao = i[0]   
-            break
-        
-
+            break        
 print(soma)
-            
-           
+
+
     
