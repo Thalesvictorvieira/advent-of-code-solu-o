@@ -10,7 +10,7 @@ posicao = 0          # começa no 'r' (índice 0)
 distancia_total = 0
 
 # Uma jogada para cada letra do input
-for _ in range(len(texto_enorme)):
+for i in range(len(texto_enorme)):
     # Testa do maior pulo (6) até o menor (1)
     for pulo in [6, 5, 4, 3, 2, 1]:
         # O '% 6' faz o índice voltar para o início depois do 'v'
